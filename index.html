@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Komorebi Labs</title>
+    <link
+      rel="icon"
+      type="image/jpeg"
+      href="./fav.jpg"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        margin: 0;
+        min-height: 100%;
+      }
+
+      html {
+        height: -webkit-fill-available;
+        background-image: url("./background.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+
+      body {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        min-height: -webkit-fill-available;
+        min-height: 100vh;
+        min-height: 100svh;
+        min-height: 100dvh;
+        overflow-x: hidden;
+        overflow-y: auto;
+        padding: 1rem 1rem calc(10px + env(safe-area-inset-bottom));
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        inset: -12vh -12vw;
+        background-image: url("./background.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        transform: none;
+        z-index: 0;
+      }
+
+      .bg-fixed {
+        position: fixed;
+        inset: -12vh -12vw;
+        background-image: url("./background.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      body > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      h1 {
+        margin: 0;
+        text-align: center;
+        font-size: clamp(3rem, 10vw, 8rem);
+        color: #ffffff;
+        font-family: "Instrument Serif", serif;
+        font-weight: 400;
+      }
+
+      .hero {
+        display: grid;
+        justify-items: center;
+        gap: 1.5rem;
+        padding: 1rem 0 2rem;
+      }
+
+      @media (min-width: 769px) {
+        .hero {
+          flex: 1;
+          align-content: center;
+        }
+      }
+
+      .tweet-wrap {
+        width: min(92vw, 550px);
+        border-radius: 25px;
+        overflow: hidden;
+      }
+
+      .tweet-wrap iframe {
+        display: block;
+        border-radius: 25px;
+        border: 0;
+      }
+
+      .komorebi-note {
+        margin: 0 0 1rem;
+        color: #ffffff;
+        font-size: 0.95rem;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        text-align: left;
+        display: block;
+      }
+
+      .audio-toggle {
+        position: fixed;
+        right: 15px;
+        bottom: 1.5rem;
+        width: 88px;
+        height: 88px;
+        border: 1.5px solid rgba(255, 255, 255, 0.55);
+        padding: 0;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(4px);
+        -webkit-backdrop-filter: blur(4px);
+        box-shadow:
+          inset 2px 2px 1px 0 rgba(255, 255, 255, 0.28),
+          inset -2px -2px 2px 1px rgba(255, 255, 255, 0.24),
+          0 4px 10px rgba(0, 0, 0, 0.18);
+        cursor: pointer;
+        transition: transform 0.15s ease;
+        overflow: hidden;
+        border-radius: 999px;
+        color: #ffffff;
+        font-family: "Instrument Serif", serif;
+        font-size: 1.15rem;
+      }
+
+      .audio-toggle:hover {
+        transform: scale(1.04);
+      }
+
+      .audio-toggle:focus-visible {
+        outline: 2px solid #ffffff;
+        outline-offset: 4px;
+      }
+
+      .audio-toggle-label {
+        position: relative;
+        z-index: 1;
+        pointer-events: none;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          min-height: 100vh;
+          min-height: 100svh;
+          min-height: 100dvh;
+          padding: 1rem 1rem calc(10px + env(safe-area-inset-bottom));
+        }
+
+        body::before {
+          inset: 0;
+          min-height: 100dvh;
+          background-size: cover;
+          background-position: center;
+        }
+
+        .audio-toggle {
+          width: 64px;
+          height: 64px;
+          font-size: 0.9rem;
+          right: 15px;
+          bottom: calc(1.5rem + env(safe-area-inset-bottom));
+        }
+      }
+
+      @supports (-webkit-touch-callout: none) {
+        body::before {
+          display: none;
+        }
+      }
+
+      footer {
+        position: relative;
+        z-index: 3;
+        text-align: left;
+        margin: auto 0 0;
+        padding-bottom: calc(10px + env(safe-area-inset-bottom));
+        color: #ffffff;
+        font-size: 0.9rem;
+        letter-spacing: 0.02em;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+
+      footer a {
+        color: #ffffff;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      class="bg-fixed"
+      aria-hidden="true"
+    ></div>
+    <p class="komorebi-note">
+      Komorebi (木漏れ日) is a Japanese word describing sunlight that filter through leaves of trees.
+    </p>
+    <main class="hero">
+      <h1>Komorebi Labs</h1>
+      <div class="tweet-wrap">
+        <blockquote class="twitter-tweet" data-dnt="true" data-theme="light">
+          <a href="https://twitter.com/i/status/2036809842304672124"></a>
+        </blockquote>
+        <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+      </div>
+    </main>
+    <audio
+      id="bgAudio"
+      src="./ES_Birds, Songbird, Blackbird, Other Distant Birds, Deciduous Forest, Summer, Evening - Epidemic Sound.mp3"
+      loop
+      autoplay
+      playsinline
+      webkit-playsinline="true"
+      preload="auto"
+    ></audio>
+    <button
+      id="audioToggle"
+      class="audio-toggle"
+      type="button"
+      aria-label="Mute audio"
+    >
+      <span
+        id="audioToggleLabel"
+        class="audio-toggle-label"
+      >
+        Mute
+      </span>
+    </button>
+    <footer>
+        © 2026 Komorebi Labs LLC. All rights reserved. /
+      <a href="mailto:support@komorebilabs.app">support@komorebilabs.app</a>
+    </footer>
+
+    <script>
+      const audio = document.getElementById("bgAudio");
+      const toggleButton = document.getElementById("audioToggle");
+      const toggleLabel = document.getElementById("audioToggleLabel");
+      audio.loop = true;
+      audio.playsInline = true;
+
+      const syncButtonText = () => {
+        if (audio.muted) {
+          toggleButton.setAttribute("aria-label", "Unmute audio");
+          toggleLabel.textContent = "Unmute";
+        } else {
+          toggleButton.setAttribute("aria-label", "Mute audio");
+          toggleLabel.textContent = "Mute";
+        }
+      };
+
+      // Attempt autoplay with sound first, then fallback to muted autoplay.
+      const startAudio = () =>
+        audio.play().catch(() => {
+          audio.muted = true;
+          syncButtonText();
+          return audio.play().catch(() => {});
+        });
+
+      startAudio().catch(() => {});
+
+      // If autoplay is blocked, retry on first interaction.
+      const resumeAudio = () => {
+        if (audio.paused) {
+          audio.play().catch(() => {});
+        }
+      };
+      window.addEventListener("click", resumeAudio, { once: true });
+      window.addEventListener("keydown", resumeAudio, { once: true });
+      window.addEventListener("touchstart", resumeAudio, { once: true });
+
+      toggleButton.addEventListener("click", () => {
+        audio.muted = !audio.muted;
+        if (audio.paused) {
+          audio.play().catch(() => {});
+        }
+        syncButtonText();
+      });
+
+      window.addEventListener("resize", syncButtonText);
+      syncButtonText();
+    </script>
+  </body>
+</html>

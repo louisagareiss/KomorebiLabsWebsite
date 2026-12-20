@@ -6,6 +6,7 @@ iPhone and iPad: December 20, 2026 (iOS / iPadOS 26.6 or later)
 Apple Vision Pro: February 20, 2027
 Price: Free. One-time “More Levels” purchase (US $8.99)
 Languages: English, German, French, Spanish, Italian, Japanese, Korean
+Game Center: Supported: leaderboards and achievements
 Age rating: 4+
 App Store: https://apps.apple.com/app/id6836462641
 Website: https://komorebilabs.app
@@ -23,4 +24,4 @@ Features
 - Six gardens with twelve levels each; the first six in every garden are free
 - Every level on Apple Vision Pro has its own scenery and soundscape
 - Relaxed mode on iPhone and iPad: fewer dots, wider timing, no two-finger notes
-- Game Center leaderboards for each garden
+- Game Center support: leaderboards for each garden, plus achievements

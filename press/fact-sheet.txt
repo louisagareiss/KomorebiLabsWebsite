@@ -1,0 +1,26 @@
+Garden of Sound: fact sheet
+
+Developer: Komorebi Labs LLC
+Genre: Calm music and rhythm game
+iPhone and iPad: December 20, 2026 (iOS / iPadOS 26.6 or later)
+Apple Vision Pro: February 20, 2027
+Price: Free. One-time “More Levels” purchase (US $8.99)
+Languages: English, German, French, Spanish, Italian, Japanese, Korean
+Age rating: 4+
+App Store: https://apps.apple.com/app/id6836462641
+Website: https://komorebilabs.app
+Press contact: support@komorebilabs.app
+
+Garden of Sound is a calm music game in which every note you play makes something bloom. No rush, no punishment and no pressure to be perfect.
+
+Glowing dots appear as the music plays. Tap each one as its ring closes and hold the ringed ones until they fill. Every touch plays a note, so your playing becomes part of the music.
+
+Six gardens (Ocean Hush, Mossy Grove, Moonlit Meadow, Rainy Pond, Desert Dusk and Snowy Hollow) each have their own colors, ambience and music. The score is called harmony: how well your touches matched the song.
+
+On Apple Vision Pro the garden surrounds you: a midnight shore with its lighthouse, a cabin glowing in the snow, a lantern walk under the night sky. You touch the orbs with your fingertip while white blooms grow around you.
+
+Features
+- Six gardens with twelve levels each; the first six in every garden are free
+- Every level on Apple Vision Pro has its own scenery and soundscape
+- Relaxed mode on iPhone and iPad: fewer dots, wider timing, no two-finger notes
+- Game Center leaderboards for each garden

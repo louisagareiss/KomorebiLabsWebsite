@@ -18,10 +18,7 @@ Glowing dots appear as the music plays. Tap each one as its ring closes and hold
 
 Six gardens (Ocean Hush, Mossy Grove, Moonlit Meadow, Rainy Pond, Desert Dusk and Snowy Hollow) each have their own colors, ambience and music. The score is called harmony: how well your touches matched the song.
 
-On Apple Vision Pro the garden surrounds you: a midnight shore with its lighthouse, a cabin glowing in the snow, a lantern walk under the night sky. You touch the orbs with your fingertip while white blooms grow around you.
-
 Features
 - Six gardens with twelve levels each; the first six in every garden are free
-- Every level on Apple Vision Pro has its own scenery and soundscape
 - Relaxed mode on iPhone and iPad: fewer dots, wider timing, no two-finger notes
 - Game Center support: leaderboards for each garden, plus achievements
